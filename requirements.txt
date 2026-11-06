@@ -1,0 +1,26 @@
+
+# Deep Learning
+torch==2.14.1+cu126
+torchvision
+
+# YOLO
+ultralytics
+
+# Image Processing
+opencv-python
+Pillow
+albumentations
+
+# Data Processing
+numpy
+pandas
+scikit-learn
+
+# Visualization
+matplotlib
+seaborn
+
+# Utilities
+tqdm
+pyyaml
+tensorboard
