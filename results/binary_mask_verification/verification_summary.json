@@ -1,0 +1,33 @@
+[
+    {
+        "split": "train",
+        "images": 1000,
+        "masks": 1000,
+        "positive_masks": 997,
+        "empty_masks": 3,
+        "empty_filenames": [
+            "218.png",
+            "738.png",
+            "888.png"
+        ],
+        "foreground_pixels": 2077649
+    },
+    {
+        "split": "val",
+        "images": 200,
+        "masks": 200,
+        "positive_masks": 200,
+        "empty_masks": 0,
+        "empty_filenames": [],
+        "foreground_pixels": 442509
+    },
+    {
+        "split": "test",
+        "images": 300,
+        "masks": 300,
+        "positive_masks": 300,
+        "empty_masks": 0,
+        "empty_filenames": [],
+        "foreground_pixels": 754699
+    }
+]

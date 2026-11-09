@@ -1,0 +1,47 @@
+[
+    {
+        "split": "train",
+        "images_in_json": 1000,
+        "valid_images_found": 1000,
+        "missing_images": 0,
+        "annotations": 1625,
+        "valid_polygons": 1625,
+        "invalid_polygons": 0,
+        "images_with_annotations": 997,
+        "images_without_annotations": 3,
+        "images_with_multiple_annotations": 414,
+        "empty_masks": 3,
+        "dimension_mismatches": 0,
+        "sample_visualizations": 20
+    },
+    {
+        "split": "val",
+        "images_in_json": 200,
+        "valid_images_found": 200,
+        "missing_images": 0,
+        "annotations": 406,
+        "valid_polygons": 406,
+        "invalid_polygons": 0,
+        "images_with_annotations": 200,
+        "images_without_annotations": 0,
+        "images_with_multiple_annotations": 118,
+        "empty_masks": 0,
+        "dimension_mismatches": 0,
+        "sample_visualizations": 20
+    },
+    {
+        "split": "test",
+        "images_in_json": 300,
+        "valid_images_found": 300,
+        "missing_images": 0,
+        "annotations": 386,
+        "valid_polygons": 386,
+        "invalid_polygons": 0,
+        "images_with_annotations": 300,
+        "images_without_annotations": 0,
+        "images_with_multiple_annotations": 69,
+        "empty_masks": 0,
+        "dimension_mismatches": 0,
+        "sample_visualizations": 20
+    }
+]

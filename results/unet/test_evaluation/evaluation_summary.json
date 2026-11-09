@@ -1,0 +1,28 @@
+{
+    "model": "U-Net",
+    "checkpoint": "C:\\Users\\homsokhim\\PycharmProjects\\TSA-UKAN-with-ARCADE\\results\\unet\\checkpoints\\best_model.pth",
+    "threshold": 0.5,
+    "test_images": 300,
+    "macro_average": {
+        "Dice": 0.4376164736983711,
+        "IoU": 0.3077764814988324,
+        "Precision": 0.518006906935124,
+        "Recall": 0.49417978192680817,
+        "Specificity": 0.9953053408615078,
+        "Accuracy": 0.9901592763261196
+    },
+    "global_pixel_metrics": {
+        "Dice": 0.4725516335165674,
+        "IoU": 0.3093732291616157,
+        "Precision": 0.48652263302302434,
+        "Recall": 0.45936061926682564,
+        "Specificity": 0.9953024388028728,
+        "Accuracy": 0.990159276326496
+    },
+    "confusion_matrix": {
+        "TP": 346679,
+        "FP": 365886,
+        "FN": 408020,
+        "TN": 77522615
+    }
+}

@@ -1,0 +1,35 @@
+[
+    {
+        "split": "train",
+        "total_images": 1000,
+        "copied_images": 1000,
+        "total_annotations": 1625,
+        "total_polygons": 1625,
+        "positive_images": 997,
+        "empty_masks": 3,
+        "output_images": 1000,
+        "output_masks": 1000
+    },
+    {
+        "split": "val",
+        "total_images": 200,
+        "copied_images": 200,
+        "total_annotations": 406,
+        "total_polygons": 406,
+        "positive_images": 200,
+        "empty_masks": 0,
+        "output_images": 200,
+        "output_masks": 200
+    },
+    {
+        "split": "test",
+        "total_images": 300,
+        "copied_images": 300,
+        "total_annotations": 386,
+        "total_polygons": 386,
+        "positive_images": 300,
+        "empty_masks": 0,
+        "output_images": 300,
+        "output_masks": 300
+    }
+]
