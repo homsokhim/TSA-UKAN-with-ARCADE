@@ -1,0 +1,82 @@
+{
+    "model": "YOLOv8n-Seg",
+    "dataset": "ARCADE Stenosis",
+    "number_of_test_images": 300,
+    "failure_categories": [
+        {
+            "failure_category": "Overlap with FP and FN",
+            "number_of_images": 226,
+            "percentage": 75.33333333333333
+        },
+        {
+            "failure_category": "No prediction (FN)",
+            "number_of_images": 58,
+            "percentage": 19.333333333333332
+        },
+        {
+            "failure_category": "Both FP and FN (no overlap)",
+            "number_of_images": 14,
+            "percentage": 4.666666666666667
+        },
+        {
+            "failure_category": "FP only",
+            "number_of_images": 1,
+            "percentage": 0.33333333333333337
+        },
+        {
+            "failure_category": "FN only",
+            "number_of_images": 1,
+            "percentage": 0.33333333333333337
+        }
+    ],
+    "fp_fn_analysis": {
+        "total_images": 300,
+        "images_with_FP": 241,
+        "images_with_FN": 299,
+        "images_with_both_FP_and_FN": 240,
+        "images_without_FP": 59,
+        "images_without_FN": 1,
+        "percentage_with_FP": 80.33333333333333,
+        "percentage_with_FN": 99.66666666666667
+    },
+    "pixel_level_analysis": {
+        "TP": 333198,
+        "FP": 162219,
+        "FN": 433968,
+        "TN": 77713815,
+        "FP_percentage_of_positive_errors": 27.209415837648255,
+        "FN_percentage_of_positive_errors": 72.79058416235175
+    },
+    "region_size_analysis": [
+        {
+            "region_size": "Small",
+            "number_of_images": 100,
+            "mean_gt_pixels": 1013.86,
+            "mean_predicted_pixels": 1132.73,
+            "mean_dice": 0.5174791815395302,
+            "mean_iou": 0.4108648443373354,
+            "mean_precision": 0.4870091011451933,
+            "mean_recall": 0.608107570896897
+        },
+        {
+            "region_size": "Medium",
+            "number_of_images": 100,
+            "mean_gt_pixels": 2252.5,
+            "mean_predicted_pixels": 1616.53,
+            "mean_dice": 0.45651254534151886,
+            "mean_iou": 0.35138576118386294,
+            "mean_precision": 0.5256287454625709,
+            "mean_recall": 0.4451966853518631
+        },
+        {
+            "region_size": "Large",
+            "number_of_images": 100,
+            "mean_gt_pixels": 4405.3,
+            "mean_predicted_pixels": 2204.91,
+            "mean_dice": 0.4596739615322778,
+            "mean_iou": 0.34122618410807254,
+            "mean_precision": 0.6484993595319897,
+            "mean_recall": 0.3844168048035423
+        }
+    ]
+}

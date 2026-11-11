@@ -1,0 +1,12 @@
+{
+    "split": "train",
+    "total_images": 1000,
+    "total_coco_annotations": 1625,
+    "total_coco_polygons": 1625,
+    "total_yolo_polygons": 1625,
+    "polygon_count_mismatches": 0,
+    "mean_dice": 0.9927598013357292,
+    "mean_iou": 0.9856905207911998,
+    "total_difference_pixels": 27611,
+    "exact_mask_matches": 103
+}

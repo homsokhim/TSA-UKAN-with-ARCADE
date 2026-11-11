@@ -1,0 +1,6 @@
+failure_category,number_of_images,percentage
+Overlap with FP and FN,226,75.33333333333333
+No prediction (FN),58,19.333333333333332
+Both FP and FN (no overlap),14,4.666666666666667
+FP only,1,0.33333333333333337
+FN only,1,0.33333333333333337

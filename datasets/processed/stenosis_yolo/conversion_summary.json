@@ -1,0 +1,26 @@
+[
+    {
+        "split": "train",
+        "images": 1000,
+        "polygons": 1625,
+        "empty_images": 3,
+        "invalid_polygons": 0,
+        "unsupported_formats": 0
+    },
+    {
+        "split": "val",
+        "images": 200,
+        "polygons": 406,
+        "empty_images": 0,
+        "invalid_polygons": 0,
+        "unsupported_formats": 0
+    },
+    {
+        "split": "test",
+        "images": 300,
+        "polygons": 386,
+        "empty_images": 0,
+        "invalid_polygons": 0,
+        "unsupported_formats": 0
+    }
+]

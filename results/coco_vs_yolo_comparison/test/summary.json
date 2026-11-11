@@ -1,0 +1,12 @@
+{
+    "split": "test",
+    "total_images": 300,
+    "total_coco_annotations": 386,
+    "total_coco_polygons": 386,
+    "total_yolo_polygons": 386,
+    "polygon_count_mismatches": 0,
+    "mean_dice": 0.9975884335410206,
+    "mean_iou": 0.9952099719300365,
+    "total_difference_pixels": 3296,
+    "exact_mask_matches": 113
+}

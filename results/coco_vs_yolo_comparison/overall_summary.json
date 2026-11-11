@@ -1,0 +1,38 @@
+[
+    {
+        "split": "train",
+        "total_images": 1000,
+        "total_coco_annotations": 1625,
+        "total_coco_polygons": 1625,
+        "total_yolo_polygons": 1625,
+        "polygon_count_mismatches": 0,
+        "mean_dice": 0.9927598013357292,
+        "mean_iou": 0.9856905207911998,
+        "total_difference_pixels": 27611,
+        "exact_mask_matches": 103
+    },
+    {
+        "split": "val",
+        "total_images": 200,
+        "total_coco_annotations": 406,
+        "total_coco_polygons": 406,
+        "total_yolo_polygons": 406,
+        "polygon_count_mismatches": 0,
+        "mean_dice": 0.9924938341916303,
+        "mean_iou": 0.9851632683728611,
+        "total_difference_pixels": 6020,
+        "exact_mask_matches": 18
+    },
+    {
+        "split": "test",
+        "total_images": 300,
+        "total_coco_annotations": 386,
+        "total_coco_polygons": 386,
+        "total_yolo_polygons": 386,
+        "polygon_count_mismatches": 0,
+        "mean_dice": 0.9975884335410206,
+        "mean_iou": 0.9952099719300365,
+        "total_difference_pixels": 3296,
+        "exact_mask_matches": 113
+    }
+]
