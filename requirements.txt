@@ -24,3 +24,6 @@ seaborn
 tqdm
 pyyaml
 tensorboard
+
+# Timm for Ukan
+timm

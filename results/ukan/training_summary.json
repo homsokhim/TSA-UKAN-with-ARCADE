@@ -1,0 +1,10 @@
+{
+    "model": "Vanilla U-KAN",
+    "dataset": "ARCADE Stenosis",
+    "best_epoch": 58,
+    "best_validation_dice": 0.3941919108968415,
+    "epochs_completed": 108,
+    "training_time_seconds": 16259.127358913422,
+    "training_time_hours": 4.516424266364839,
+    "checkpoint": "C:\\Users\\homsokhim\\PycharmProjects\\TSA-UKAN-with-ARCADE\\results\\ukan\\checkpoints\\best_model.pth"
+}

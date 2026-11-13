@@ -1,0 +1,10 @@
+{
+    "model": "U-KAN + Strip Attention",
+    "dataset": "ARCADE Stenosis",
+    "best_epoch": 23,
+    "best_validation_dice": 0.4330780647844027,
+    "epochs_completed": 73,
+    "training_time_seconds": 11546.845197677612,
+    "training_time_hours": 3.2074569993548923,
+    "checkpoint": "C:\\Users\\homsokhim\\PycharmProjects\\TSA-UKAN-with-ARCADE\\results\\ukan_strip_attention\\checkpoints\\best_model.pth"
+}

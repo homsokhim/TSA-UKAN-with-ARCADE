@@ -1,0 +1,32 @@
+{
+    "model": "Vanilla U-KAN",
+    "dataset": "ARCADE Stenosis",
+    "split": "test",
+    "test_images": 300,
+    "checkpoint": "C:\\Users\\homsokhim\\PycharmProjects\\TSA-UKAN-with-ARCADE\\results\\ukan\\checkpoints\\best_model.pth",
+    "checkpoint_epoch": 58,
+    "threshold": 0.5,
+    "image_size": 512,
+    "macro_metrics": {
+        "dice": 0.32762479200938943,
+        "iou": 0.2249800631584562,
+        "precision": 0.6156412979695965,
+        "recall": 0.29641078475884275
+    },
+    "global_metrics": {
+        "dice": 0.37267063914659676,
+        "iou": 0.22900750647750287,
+        "precision": 0.5853702137803446,
+        "recall": 0.27334738750160353
+    },
+    "global_counts": {
+        "TP": 206295,
+        "FP": 146123,
+        "FN": 548404,
+        "TN": 77742378
+    },
+    "specificity": 0.9981239464346605,
+    "accuracy": 0.9911686325073242,
+    "evaluation_time_seconds": 33.94358682632446,
+    "evaluation_time_minutes": 0.5657264471054078
+}

@@ -1,0 +1,38 @@
+{
+    "model": "U-KAN + Strip Attention",
+    "checkpoint": "C:\\Users\\homsokhim\\PycharmProjects\\TSA-UKAN-with-ARCADE\\results\\ukan_strip_attention\\checkpoints\\best_model.pth",
+    "checkpoint_epoch": 23,
+    "dataset": "ARCADE Stenosis",
+    "test_images": 300,
+    "image_size": 512,
+    "threshold": 0.5,
+    "macro_metrics": {
+        "dice": 0.3845961190139831,
+        "iou": 0.2641049939044474,
+        "precision": 0.4837227935421322,
+        "recall": 0.4662810662244177
+    },
+    "global_metrics": {
+        "dice": 0.4118972425171266,
+        "iou": 0.25936435194535484,
+        "precision": 0.41876303311703295,
+        "recall": 0.4052529551517353
+    },
+    "pixel_counts": {
+        "TP": 305844,
+        "FP": 424507,
+        "FN": 448855,
+        "TN": 77463994
+    },
+    "error_distribution": {
+        "FP_share": 0.4860607628909334,
+        "FN_share": 0.5139392371089521
+    },
+    "failure_categories": {
+        "FP_and_FN_with_overlap": 249,
+        "FP_and_FN_no_overlap": 23,
+        "FN_only": 10,
+        "No_prediction_FN_only": 9,
+        "FP_only": 9
+    }
+}
