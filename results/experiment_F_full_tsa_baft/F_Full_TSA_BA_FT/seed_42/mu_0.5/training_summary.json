@@ -1,0 +1,12 @@
+{
+  "experiment_id": "F",
+  "experiment_name": "F_Full_TSA_BA_FT",
+  "seed": 42,
+  "edge_coefficient_mu": 0.5,
+  "best_epoch": 15,
+  "best_validation_dice": 0.43630394881790013,
+  "epochs_completed": 45,
+  "training_time_seconds": 9538.421481609344,
+  "training_time_hours": 2.6495615226692624,
+  "best_checkpoint": "C:\\Users\\homsokhim\\PycharmProjects\\TSA-UKAN-with-ARCADE\\results\\experiment_F_full_tsa_baft\\F_Full_TSA_BA_FT\\seed_42\\mu_0.5\\checkpoints\\best_model.pth"
+}

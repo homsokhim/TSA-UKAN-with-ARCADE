@@ -1,0 +1,11 @@
+{
+  "experiment_id": "E",
+  "experiment_name": "E_Full_TSA",
+  "seed": 42,
+  "best_epoch": 24,
+  "best_validation_dice": 0.4197062944344593,
+  "epochs_completed": 74,
+  "training_time_seconds": 15587.341054677963,
+  "training_time_hours": 4.329816959632767,
+  "best_checkpoint": "C:\\Users\\homsokhim\\PycharmProjects\\TSA-UKAN-with-ARCADE\\results\\tsa_component_ablation\\E_Full_TSA\\seed_42\\checkpoints\\best_model.pth"
+}

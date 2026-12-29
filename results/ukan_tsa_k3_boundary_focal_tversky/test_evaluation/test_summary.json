@@ -1,0 +1,55 @@
+{
+    "experiment": "UKAN_TSA_K3_BOUNDARY_AWARE_FOCAL_TVERSKY",
+    "model": "U-KAN + TSA (k=3)",
+    "loss": "Boundary-Aware Focal-Tversky Loss",
+    "dataset": "ARCADE Stenosis",
+    "split": "test",
+    "number_of_images": 300,
+    "checkpoint_path": "C:\\Users\\homsokhim\\PycharmProjects\\TSA-UKAN-with-ARCADE\\results\\ukan_tsa_k3_boundary_focal_tversky\\checkpoints\\best_model.pth",
+    "checkpoint_epoch": 18,
+    "best_validation_dice_at_training_threshold_0_50": 0.45136009605635424,
+    "frozen_threshold": 0.649,
+    "threshold_selection": "Selected on validation set; not changed for test",
+    "test_metrics": {
+        "macro_metrics": {
+            "dice": 0.41841373982861507,
+            "iou": 0.29468528119046483,
+            "precision": 0.43804244391795916,
+            "recall": 0.4942523455547507,
+            "specificity": 0.9945122163765938,
+            "accuracy": 0.9896550114949544,
+            "hd95_pixels": 100.07331545210154,
+            "boundary_dice": 0.11331494795802527
+        },
+        "global_metrics": {
+            "dice": 0.4756744006491209,
+            "iou": 0.31205564011500087,
+            "precision": 0.4630686452396548,
+            "recall": 0.4889856750837089,
+            "specificity": 0.9945062365496031,
+            "accuracy": 0.9896550114949544
+        },
+        "pixel_counts": {
+            "TP": 369037,
+            "FP": 427901,
+            "FN": 385662,
+            "TN": 77460600
+        },
+        "pixel_error_shares": {
+            "FP_share_of_FP_plus_FN": 0.5259592680591423,
+            "FN_share_of_FP_plus_FN": 0.47404073194085766
+        },
+        "image_failure_categories": {
+            "both_FP_and_FN": 294,
+            "FP_only": 1,
+            "FN_only": 5,
+            "neither_FP_nor_FN": 0
+        },
+        "hd95_valid_image_count": 297,
+        "prediction_empty_image_count": 3,
+        "ground_truth_empty_image_count": 0
+    },
+    "hd95_definition": "Symmetric 95th percentile Hausdorff distance between 8-connected 2D binary mask boundaries, in pixels. Images with an empty prediction or target are excluded from the macro HD95 mean and counted separately.",
+    "boundary_dice_definition": "Binary 3x3 morphological boundary Dice, averaged per image.",
+    "test_data_used_for_threshold_selection": false
+}

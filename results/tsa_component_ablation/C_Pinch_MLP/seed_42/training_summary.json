@@ -1,0 +1,11 @@
+{
+  "experiment_id": "C",
+  "experiment_name": "C_Pinch_MLP",
+  "seed": 42,
+  "best_epoch": 22,
+  "best_validation_dice": 0.42372450993309974,
+  "epochs_completed": 72,
+  "training_time_seconds": 10972.486901521683,
+  "training_time_hours": 3.0479130282004676,
+  "best_checkpoint": "C:\\Users\\homsokhim\\PycharmProjects\\TSA-UKAN-with-ARCADE\\results\\tsa_component_ablation\\C_Pinch_MLP\\seed_42\\checkpoints\\best_model.pth"
+}

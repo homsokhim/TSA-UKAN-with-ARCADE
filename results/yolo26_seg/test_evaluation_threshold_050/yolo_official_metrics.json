@@ -1,0 +1,16 @@
+{
+    "model": "YOLO26n-Seg",
+    "confidence_threshold": 0.5,
+    "mask_threshold": 0.5,
+    "image_size": 512,
+    "official_yolo_metrics": {
+        "box_precision": 0.42857142857142855,
+        "box_recall": 0.12435233160621761,
+        "box_map50": 0.06997766918797765,
+        "box_map50_95": 0.03250025908793404,
+        "mask_precision": 0.5267857142857143,
+        "mask_recall": 0.15284974093264247,
+        "mask_map50": 0.10053137054828801,
+        "mask_map50_95": 0.03210243808956547
+    }
+}

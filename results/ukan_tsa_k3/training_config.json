@@ -1,0 +1,31 @@
+{
+    "experiment": "UKAN_TSA_K3_ARCADE",
+    "model": "U-KAN + Tubular-Strip Attention",
+    "dataset": "ARCADE Stenosis",
+    "seed": 42,
+    "image_size": 512,
+    "input_channels": 1,
+    "num_classes": 1,
+    "embed_dims": [
+        128,
+        160,
+        256
+    ],
+    "no_kan": false,
+    "deep_supervision": false,
+    "batch_size": 1,
+    "epochs": 500,
+    "learning_rate": 0.0001,
+    "kan_learning_rate": 0.01,
+    "weight_decay": 0.0001,
+    "kan_weight_decay": 0.0001,
+    "loss": "Original BCEDiceLoss",
+    "optimizer": "Adam",
+    "scheduler": "CosineAnnealingLR",
+    "min_lr": 1e-05,
+    "threshold": 0.5,
+    "use_strip_attention": false,
+    "use_tsa": true,
+    "early_stopping_patience": 50,
+    "device": "cuda"
+}

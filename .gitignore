@@ -1,0 +1,15 @@
+# weights, data, archives
+*.pth
+*.pt
+*.ckpt
+*.zip
+datasets/
+
+# caches and training runs
+__pycache__/
+*.pyc
+runs/
+
+# generated images
+results/**/*.png
+results/**/*.jpg

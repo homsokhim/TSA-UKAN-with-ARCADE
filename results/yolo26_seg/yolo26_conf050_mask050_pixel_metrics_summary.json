@@ -1,0 +1,33 @@
+{
+    "model": "YOLO26n-Seg",
+    "checkpoint": "C:\\Users\\homsokhim\\PycharmProjects\\TSA-UKAN-with-ARCADE\\results\\yolo26_seg\\training\\weights\\best.pt",
+    "test_images": "C:\\Users\\homsokhim\\PycharmProjects\\TSA-UKAN-with-ARCADE\\datasets\\processed\\stenosis_yolo\\images\\test",
+    "test_labels": "C:\\Users\\homsokhim\\PycharmProjects\\TSA-UKAN-with-ARCADE\\datasets\\processed\\stenosis_yolo\\labels\\test",
+    "number_of_test_images": 300,
+    "confidence_threshold": 0.5,
+    "mask_threshold_applied_to_returned_masks": 0.5,
+    "image_size_argument": 512,
+    "prediction": "Union of all predicted instance masks per image",
+    "ground_truth": "YOLO polygons rasterized at original image dimensions",
+    "macro_average_per_image": {
+        "dice": 0.1920126461812251,
+        "iou": 0.15131245902272664,
+        "precision": 0.23459173971731626,
+        "recall": 0.18173121250138982
+    },
+    "micro_global_pixels": {
+        "dice": 0.2851123135459889,
+        "iou": 0.16625713497047429,
+        "precision": 0.75268763215005,
+        "recall": 0.17586415456367982
+    },
+    "metric_conventions": {
+        "both_masks_empty": "Dice=1 and IoU=1",
+        "precision_zero_division": 0,
+        "recall_zero_division": 0
+    },
+    "total_tp_pixels": 134917,
+    "total_fp_pixels": 44330,
+    "total_fn_pixels": 632249,
+    "note": "These are pixel-level binary metrics, not Ultralytics instance mAP. Ultralytics may return already-binarized masks; in that case applying 0.50 to returned masks does not change their values."
+}

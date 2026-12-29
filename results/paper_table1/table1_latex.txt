@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Quantitative comparison on the 300-image ARCADE stenosis test set.}
+\label{tab:overall_comparison}
+\begin{tabular}{lcccc}
+\hline
+Model & Dice & IoU & Precision & Recall \\
+\hline
+U-Net & 0.4376 & 0.3078 & 0.5180 & 0.4942 \\
+YOLO26n-Seg & 0.1920 & 0.1513 & 0.2346 & 0.1817 \\
+Vanilla U-KAN & 0.3276 & 0.2250 & 0.6156 & 0.2964 \\
+U-KAN + Strip Attention & 0.3846 & 0.2641 & 0.4837 & 0.4663 \\
+TSA + BCE-Dice & 0.4068 & 0.2812 & 0.4852 & 0.4850 \\
+TSA + Focal-Tversky & 0.3960 & 0.2843 & 0.5453 & 0.4069 \\
+TSA + BA-FT (Proposed) & 0.3983 & 0.2787 & 0.4770 & 0.4405 \\
+\hline
+\end{tabular}
+\end{table}

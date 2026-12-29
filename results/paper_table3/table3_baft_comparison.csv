@@ -1,0 +1,7 @@
+Metric,Standard Focal-Tversky (E),BA-FT (F)
+Dice,0.418,0.373
+IoU,0.2978,0.2631
+Precision,0.505,0.5413
+Recall,0.4977,0.3952
+Boundary Dice,0.1009,0.1076
+HD95 (pixels),97.8,94.91

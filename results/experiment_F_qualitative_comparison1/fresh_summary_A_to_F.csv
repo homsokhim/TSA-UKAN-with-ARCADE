@@ -1,0 +1,2 @@
+﻿boundary_dice,checkpoint,config,dice,experiment,experiment_name,hd95_pixels,iou,num_test_images,precision,recall,seed,threshold
+0.317207066860439,C:\Users\homsokhim\PycharmProjects\TSA-UKAN-with-ARCADE\results\experiment_F_full_tsa_baft\F_Full_TSA_BA_FT\seed_42\mu_2\checkpoints\best_model.pth,C:\Users\homsokhim\PycharmProjects\TSA-UKAN-with-ARCADE\results\experiment_F_full_tsa_baft\F_Full_TSA_BA_FT\seed_42\mu_2\training_config.json,0.41093565949665023,F,F_Full_TSA_BA_FT,142.17173123600796,0.2920074011634017,300,0.45089771260603567,0.47154189134557695,42,0.5

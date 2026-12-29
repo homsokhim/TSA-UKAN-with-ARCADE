@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Comparison of Standard Focal-Tversky and BA-FT on the ARCADE test set.}
+\label{tab:baft_comparison}
+\begin{tabular}{lcc}
+\hline
+Metric & Standard Focal-Tversky (E) & BA-FT (F) \\
+\hline
+Dice & \textbf{0.4180} & 0.3730 \\
+IoU & \textbf{0.2978} & 0.2631 \\
+Precision & 0.5050 & \textbf{0.5413} \\
+Recall & \textbf{0.4977} & 0.3952 \\
+Boundary Dice & 0.1009 & \textbf{0.1076} \\
+HD95 (pixels) & 97.80 & \textbf{94.91} \\
+\hline
+\end{tabular}
+\end{table}

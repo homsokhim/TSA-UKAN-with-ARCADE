@@ -3,28 +3,28 @@
     "checkpoint": "C:\\Users\\homsokhim\\PycharmProjects\\TSA-UKAN-with-ARCADE\\results\\yolo26_seg\\training\\weights\\best.pt",
     "dataset": "ARCADE Stenosis",
     "test_split": "test",
-    "confidence_threshold": 0.25,
+    "confidence_threshold": 0.5,
     "mask_threshold": 0.5,
     "image_size": 512,
     "pixel_level_results": {
         "number_of_test_images": 300,
         "macro_metrics": {
-            "macro_dice": 0.5571959693097758,
-            "macro_iou": 0.43371588890461754,
-            "macro_precision": 0.587848578496612,
-            "macro_recall": 0.6041732133084702
+            "macro_dice": 0.1920137385348424,
+            "macro_iou": 0.15131356747995212,
+            "macro_precision": 0.23459721397515415,
+            "macro_recall": 0.18173103123064663
         },
         "global_metrics": {
-            "global_dice": 0.6081186076880972,
-            "global_iou": 0.43690404300758523,
-            "global_precision": 0.639106135622288,
-            "global_recall": 0.5799970280226183
+            "global_dice": 0.285108990817933,
+            "global_iou": 0.16625487526109217,
+            "global_precision": 0.7526890718796724,
+            "global_recall": 0.1758615475659766
         },
         "confusion_counts": {
-            "TP": 444954,
-            "FP": 251259,
-            "FN": 322212,
-            "TN": 77624775
+            "TP": 134915,
+            "FP": 44329,
+            "FN": 632251,
+            "TN": 77831705
         }
     },
     "official_yolo_metrics": {

@@ -1,0 +1,54 @@
+{
+    "model": "U-KAN + Tubular-Strip Attention",
+    "dataset": "ARCADE Stenosis",
+    "split": "validation",
+    "number_of_images": 200,
+    "checkpoint": "C:\\Users\\homsokhim\\PycharmProjects\\TSA-UKAN-with-ARCADE\\results\\ukan_tsa_k3_focal_tversky\\checkpoints\\best_model.pth",
+    "best_epoch": 27,
+    "selection_metric": "Validation macro Dice",
+    "selected_threshold": 0.00118851,
+    "selected_macro_metrics": {
+        "dice": 0.44409047165515037,
+        "iou": 0.3121351132608329,
+        "precision": 0.4502478611918115,
+        "recall": 0.5542299092830354,
+        "specificity": 0.9942293241745033,
+        "accuracy": 0.9903562927246131
+    },
+    "selected_global_metrics": {
+        "dice": 0.48396289000709497,
+        "iou": 0.3192289204645059,
+        "precision": 0.4412793305552511,
+        "recall": 0.535787972674107,
+        "specificity": 0.9942255930510603,
+        "accuracy": 0.9903562927246093
+    },
+    "pixel_counts": {
+        "TP": 237091,
+        "FP": 300190,
+        "FN": 205418,
+        "TN": 51686101
+    },
+    "threshold_search": {
+        "coarse_threshold_count": 130,
+        "coarse_minimum": 1e-06,
+        "coarse_maximum": 0.891,
+        "low_threshold_grid": {
+            "minimum": 1e-06,
+            "maximum": 0.001,
+            "points": 41,
+            "spacing": "logarithmic"
+        },
+        "standard_threshold_grid": {
+            "minimum": 0.001,
+            "maximum": 0.9,
+            "step": 0.01
+        },
+        "fine_search_method": "linear around coarse optimum",
+        "low_threshold_fine_minimum": 1e-07,
+        "low_threshold_fine_maximum": 0.01,
+        "low_threshold_fine_points": 81,
+        "standard_fine_step": 0.001,
+        "standard_fine_range": 0.02
+    }
+}

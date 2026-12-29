@@ -1,0 +1,11 @@
+{
+  "experiment_id": "D",
+  "experiment_name": "D_NoPinch_KAN",
+  "seed": 42,
+  "best_epoch": 17,
+  "best_validation_dice": 0.429244783098777,
+  "epochs_completed": 67,
+  "training_time_seconds": 13889.106565713882,
+  "training_time_hours": 3.858085157142745,
+  "best_checkpoint": "C:\\Users\\homsokhim\\PycharmProjects\\TSA-UKAN-with-ARCADE\\results\\tsa_component_ablation\\D_NoPinch_KAN\\seed_42\\checkpoints\\best_model.pth"
+}

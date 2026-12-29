@@ -1,0 +1,11 @@
+{
+    "experiment": "UKAN_TSA_K3_ARCADE",
+    "model": "U-KAN + Tubular-Strip Attention",
+    "dataset": "ARCADE Stenosis",
+    "best_epoch": 28,
+    "best_validation_dice": 0.45509814488245953,
+    "epochs_completed": 78,
+    "training_time_seconds": 16184.127687454224,
+    "training_time_hours": 4.49559102429284,
+    "checkpoint": "C:\\Users\\homsokhim\\PycharmProjects\\TSA-UKAN-with-ARCADE\\results\\ukan_tsa_k3\\checkpoints\\best_model.pth"
+}

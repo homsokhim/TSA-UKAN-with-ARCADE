@@ -1,0 +1,8 @@
+Model,Threshold,Test images,Source,Notes
+U-Net,0.5,300,results\unet\test_evaluation\evaluation_summary.json,
+YOLO26n-Seg,confidence=0.50; mask=0.50,300,results\yolo26_seg\yolo26_conf050_mask050_pixel_metrics_summary.json,
+Vanilla U-KAN,0.5,300,results\ukan\evaluation\evaluation_summary.json,
+U-KAN + Strip Attention,0.5,300,results\ukan_strip_attention\test_evaluation\test_summary.json,
+TSA + BCE-Dice,0.5,300,results\ukan_tsa_k3\test_evaluation_threshold_050\test_summary.json,
+TSA + Focal-Tversky,0.5,300,results\ukan_tsa_k3_focal_tversky\test_evaluation_threshold_050\test_summary.json,Fixed threshold 0.50 used for the test evaluation; verify the saved summary records this same threshold.
+TSA + BA-FT (Proposed),0.50,300,results\experiment_F_full_tsa_baft\F_Full_TSA_BA_FT\seed_123\mu_2\test_evaluation_threshold_050\test_per_image_metrics.csv,Per-image macro average; 18 undefined precision values set to 0 (zero_division=0). Current evaluation CSV uses image_index rather than image_name.

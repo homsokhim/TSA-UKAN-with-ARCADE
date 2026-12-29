@@ -1,0 +1,63 @@
+{
+    "model": "U-KAN + Tubular-Strip Attention",
+    "experiment": "UKAN_TSA_K3_ARCADE",
+    "tsa_kernel_size": 3,
+    "dataset": "ARCADE Stenosis",
+    "split": "test",
+    "number_of_images": 300,
+    "checkpoint": "C:\\Users\\homsokhim\\PycharmProjects\\TSA-UKAN-with-ARCADE\\results\\ukan_tsa_k3\\checkpoints\\best_model.pth",
+    "best_epoch": 28,
+    "best_validation_dice": 0.45509814488245953,
+    "threshold": 0.249,
+    "image_size": 512,
+    "macro_metrics": {
+        "dice": 0.4096013836417737,
+        "iou": 0.283124123427589,
+        "precision": 0.464969540891526,
+        "recall": 0.5050829886696004,
+        "specificity": 0.9941989117185452,
+        "accuracy": 0.989094301859542
+    },
+    "global_metrics": {
+        "dice": 0.44895861241701707,
+        "iou": 0.2894562427613124,
+        "precision": 0.43578917695901187,
+        "recall": 0.46294880475534445,
+        "specificity": 0.9941923776399292,
+        "accuracy": 0.9890943018595377
+    },
+    "pixel_counts": {
+        "TP": 349387,
+        "FP": 452347,
+        "FN": 405312,
+        "TN": 77436154
+    },
+    "failure_analysis": {
+        "FP_and_FN_with_overlap": {
+            "count": 260,
+            "percentage": 86.66666666666667
+        },
+        "FP_and_FN_no_overlap": {
+            "count": 24,
+            "percentage": 8.0
+        },
+        "No_prediction_FN_only": {
+            "count": 8,
+            "percentage": 2.666666666666667
+        },
+        "FN_only": {
+            "count": 5,
+            "percentage": 1.6666666666666667
+        },
+        "FP_only": {
+            "count": 3,
+            "percentage": 1.0
+        }
+    },
+    "pixel_error_analysis": {
+        "FP_percentage_of_errors": 52.74205715791474,
+        "FN_percentage_of_errors": 47.25794284208526,
+        "total_FP": 452347,
+        "total_FN": 405312
+    }
+}

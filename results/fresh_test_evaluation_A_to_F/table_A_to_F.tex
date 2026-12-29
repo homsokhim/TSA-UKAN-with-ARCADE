@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\caption{Test-set comparison of experiments A--F.}
+\label{tab:ablation_a_to_f}
+\begin{tabular}{lrrrrrrr}
+\hline
+Model & N & Dice & IoU & Precision & Recall & Boundary Dice & HD95 (px) \\
+\hline
+A - Vanilla U-KAN & 300 & 0.3619 & 0.2541 & \textbf{0.4714} & 0.3722 & 0.2530 & 141.1498 \\
+B - No Pinch + MLP & — & -- & -- & -- & -- & -- & -- \\
+C - Pinch + MLP & 300 & 0.3555 & 0.2447 & 0.4653 & 0.3628 & 0.2385 & \textbf{122.5898} \\
+D - No Pinch + KAN & — & -- & -- & -- & -- & -- & -- \\
+E - Full TSA & 300 & \textbf{0.4180} & \textbf{0.2978} & 0.4583 & \textbf{0.4977} & 0.2941 & 127.3679 \\
+F - Full TSA + BA-FT & 300 & 0.4109 & 0.2920 & 0.4509 & 0.4715 & \textbf{0.3172} & 142.1717 \\
+\hline
+\end{tabular}
+\end{table*}
+
+% Higher is better for Dice, IoU, Precision, Recall, and Boundary Dice.
+% Lower is better for HD95. Missing values are shown as --.
